@@ -22,29 +22,33 @@ Where:
 
 Now let's say I want to find the breeding value (_G_) of a great-looking bull calf that was born this year. I compile his stats, and then plug them into the equation and solve for G, right? Let's try that.
 
-    ----    Calf Record    ----
-    ID:           Perfection
-    Birth Weight: 70 lbs
-    Year:         2018
-    Season:       Spring
-    Age of Dam:   4 yrs
-    Herd:         Milliron X
-    Sex:          Male
-    Breed:        Irish Black
+### Calf Record
+
+ID | Perfection
+-- | -
+Birth Weight | 70 lbs
+Year | 2018
+Season | Spring
+Age of Dam | 4 yrs
+Herd | Milliron X
+Sex | Male
+Breed | Irish Black
 
 ![\Large Figure 3. Perfection Bull Calf Mixed-model equation](https://latex.codecogs.com/svg.latex?%5Cinline%20%5Chuge%2070%5Ctextup%7Blbs%7D%3DG_%7BPerfection%7D&plus;E_%7B2018%7D&plus;E_%7Bspring%7D&plus;E_%7B4%5C%2C%20yr%5C%2C%20old%5C%2C%20dam%7D&plus;E_%7BMilliron%5C%2C%20X%7D&plus;E_%7Bmale%7D&plus;E_%7BIrish%5C%2C%20Black%7D)
 
 Hmm. I just realized I don't know any of those _E_ values. Come to think of it, I remember from math class that I will need as many equations as I have unknowns, so I grab six other calves' records, and write their equations.
 
-    ----    Calf Records    ----
-    ID:           Prime          Completion     Excellence     Fulfillment    Ecstasy       Mistake
-    Birth Weight: 72 lbs         80 lbs         73 lbs         76 lbs         69 lbs        80 lbs
-    Year:         2018           2018           2017           2018           2018          2018
-    Season:       Spring         Fall           Spring         Spring         Spring        Spring
-    Age of Dam:   5 yrs          4 yrs          4 yrs          4 yrs          4 yrs         4 yrs
-    Herd:         Milliron X     Milliron X     Milliron X     Neighbor       Milliron X    Milliron X
-    Sex:          Male           Male           Male           Male           Female        Male
-    Breed:        Irish Black    Irish Black    Irish Black    Irish Black    Irish Black   Angus Cross
+### Calf Records
+
+ID | Prime | Completion | Excellence | Fulfillment | Ecstasy | Mistake
+--- | ---- | --- | --- | --- | --- | ---
+Birth Weight | 72 lbs | 80 lbs | 73 lbs | 76 lbs | 69 lbs | 80 lbs
+Year | 2018 | 2018 | 2017 | 2018 | 2018 | 2018
+Season | Spring | Fall | Spring | Spring | Spring | Spring
+Age of Dam | 5 yrs | 4 yrs | 4 yrs | 4 yrs | 4 yrs | 4 yrs
+Herd | Milliron X | Milliron X | Milliron X | Neighbor | Milliron X | Milliron X
+Sex | Male | Male | Male | Male | Female | Male
+Breed | Irish Black | Irish Black | Irish Black | Irish Black | Irish Black | Angus Cross
 
 ![\Large Figure 4. Prime calf's mixed-model equation](https://latex.codecogs.com/svg.latex?%5Cinline%20%5Chuge%2072%5Ctextup%7Blbs%7D%3DG_%7BPrime%7D&plus;E_%7B2018%7D&plus;E_%7Bspring%7D&plus;E_%7B5%5C%2C%20yr%5C%2C%20old%5C%2C%20dam%7D&plus;E_%7BMilliron%5C%2C%20X%7D&plus;E_%7Bmale%7D&plus;E_%7BIrish%5C%2C%20Black%7D)
 
